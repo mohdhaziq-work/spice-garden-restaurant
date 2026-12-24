@@ -1,104 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Menu — Spice Garden</title>
-  <meta name="description" content="Explore our royal menu of Awadhi delicacies — kebabs, biryanis, curries, and desserts." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Menu & Bill Estimator — Spice Garden</title>
   <link rel="stylesheet" href="../css/style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 </head>
 <body>
-  <div class="sidebar-overlay" id="sidebarOverlay"></div>
-  <aside class="sidebar" id="sidebar">
-    <div class="sidebar-header"><div class="sidebar-logo">SG</div><span>Spice Garden</span><button class="sidebar-close" id="sidebarClose">✕</button></div>
-    <nav class="sidebar-nav">
-      <a href="../index.html" class="sidebar-link"><span class="s-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>Home</a><div class="sidebar-divider"></div>
-      <a href="menu.html" class="sidebar-link active"><span class="s-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></span>Our Menu</a><div class="sidebar-divider"></div>
-      <a href="gallery.html" class="sidebar-link"><span class="s-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></span>Gallery</a><div class="sidebar-divider"></div>
-      <a href="reservation.html" class="sidebar-link"><span class="s-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>Reservation</a>
-    </nav>
-    <div class="sidebar-footer"><p class="sidebar-hours"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Open Daily 11 AM – 11 PM</p><a href="reservation.html" class="sidebar-cta">Reserve a Table</a></div>
-  </aside>
-  <nav class="navbar scrolled" id="navbar">
-    <div class="nav-container">
-      <a href="../index.html" class="nav-brand"><span class="brand-icon">SG</span><span class="brand-text">Spice Garden</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="../index.html" class="nav-link">Home</a></li>
-        <li><a href="menu.html" class="nav-link active">Menu</a></li>
-        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-        <li><a href="reservation.html" class="nav-link nav-cta">Reserve</a></li>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SG</span>
+        <span>
+          <span class="brand-name">Spice Garden</span>
+          <span class="brand-sub">Awadhi Kitchen · Est. 2012</span>
+        </span>
+      </a>
+      <ul class="nav-links" data-nav-links>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu & Estimator</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reservation.html">Reserve a Table</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="Open menu"><span class="ham-line ham-top"></span><span class="ham-diamond">◆</span><span class="ham-line ham-bottom"></span></button>
+      <div class="nav-actions">
+        <a href="reservation.html" class="btn btn-primary btn-sm">Book Table</a>
+        <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
     </div>
-  </nav>
+  </header>
 
   <section class="page-hero">
     <div class="container">
-      <span class="section-tag" data-reveal>Our Menu</span>
-      <h1 class="page-title" data-reveal data-delay="200">Royal <span class="gold">Delicacies</span></h1>
-      <p class="page-desc" data-reveal data-delay="400">Curated with passion, served with pride</p>
+      <span class="eyebrow" style="color:#fde68a;">Interactive Digital Menu</span>
+      <h1 class="display-title" style="margin-top:8px;">Awadhi Specialties & Tasting Estimator</h1>
+      <p>Filter by Veg, Non-Veg, or Chef’s Signatures—and build your tasting list to preview your exact table bill with 5% GST.</p>
     </div>
   </section>
 
-  <section class="menu-section section">
+  <main class="section-sm">
     <div class="container">
-      <div class="menu-filters" data-reveal>
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="veg"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 1 0-16 0c0 4.5 4 8 8 12z"/></svg>Vegetarian</button>
-        <button class="filter-btn" data-filter="nonveg"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Non-Veg</button>
-        <button class="filter-btn" data-filter="dessert"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M2 21h20"/><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-4h6v4"/></svg>Desserts</button>
+      <div class="filter-bar">
+        <input type="search" id="menu-search" class="search-input" placeholder="Search biryani, kebab, paneer, dessert…" aria-label="Search menu dishes" />
+        <div class="chip-group">
+          <button type="button" class="chip active" data-diet="all">All</button>
+          <button type="button" class="chip" data-diet="veg">Pure Veg</button>
+          <button type="button" class="chip" data-diet="nonveg">Non-Veg</button>
+          <button type="button" class="chip" data-diet="special">Chef’s Special</button>
+        </div>
       </div>
-      <div class="menu-grid" id="menuGrid">
-        <div class="menu-card" data-category="veg" data-reveal>
-          <div class="menu-img veg-bg"><span class="menu-type veg">Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Paneer Tikka Awadhi</h3><span class="menu-price">₹320</span></div><p>Smoked paneer in royal Awadhi spices, chargrilled to perfection</p></div>
-        </div>
-        <div class="menu-card" data-category="veg" data-reveal data-delay="50">
-          <div class="menu-img veg-bg"><span class="menu-type veg">Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Dum Aloo Lucknowi</h3><span class="menu-price">₹280</span></div><p>Baby potatoes slow-cooked in rich cashew cream gravy</p></div>
-        </div>
-        <div class="menu-card" data-category="veg" data-reveal data-delay="100">
-          <div class="menu-img veg-bg"><span class="menu-type veg">Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Vegetable Biryani</h3><span class="menu-price">₹350</span></div><p>Fragrant basmati rice layered with seasonal vegetables and saffron</p></div>
-        </div>
-        <div class="menu-card" data-category="veg" data-reveal data-delay="150">
-          <div class="menu-img veg-bg"><span class="menu-type veg">Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Malai Kofta</h3><span class="menu-price">₹300</span></div><p>Cheese dumplings in creamy tomato-cashew sauce</p></div>
-        </div>
-        <div class="menu-card" data-category="nonveg" data-reveal data-delay="50">
-          <div class="menu-img nonveg-bg"><span class="menu-type nonveg">Non-Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Galouti Kebab</h3><span class="menu-price">₹450</span></div><p>Melt-in-mouth kebabs made with 150+ spices, a Lucknowi legend</p></div>
-        </div>
-        <div class="menu-card" data-category="nonveg" data-reveal data-delay="100">
-          <div class="menu-img nonveg-bg"><span class="menu-type nonveg">Non-Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Lucknowi Biryani</h3><span class="menu-price">₹420</span></div><p>Layered dum biryani with tender mutton and aromatic spices</p></div>
-        </div>
-        <div class="menu-card" data-category="nonveg" data-reveal data-delay="150">
-          <div class="menu-img nonveg-bg"><span class="menu-type nonveg">Non-Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Butter Chicken Royal</h3><span class="menu-price">₹380</span></div><p>Tandoori chicken in velvety tomato-butter sauce</p></div>
-        </div>
-        <div class="menu-card" data-category="nonveg" data-reveal data-delay="200">
-          <div class="menu-img nonveg-bg"><span class="menu-type nonveg">Non-Veg</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Rogan Josh</h3><span class="menu-price">₹480</span></div><p>Kashmiri-style slow-cooked lamb in rich red gravy</p></div>
-        </div>
-        <div class="menu-card" data-category="dessert" data-reveal data-delay="100">
-          <div class="menu-img dessert-bg"><span class="menu-type dessert">Dessert</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Shahi Tukda</h3><span class="menu-price">₹220</span></div><p>Golden fried bread soaked in saffron milk, topped with rabri</p></div>
-        </div>
-        <div class="menu-card" data-category="dessert" data-reveal data-delay="150">
-          <div class="menu-img dessert-bg"><span class="menu-type dessert">Dessert</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Gulab Jamun Platter</h3><span class="menu-price">₹180</span></div><p>Soft milk dumplings in rose-cardamom sugar syrup</p></div>
-        </div>
-        <div class="menu-card" data-category="dessert" data-reveal data-delay="200">
-          <div class="menu-img dessert-bg"><span class="menu-type dessert">Dessert</span></div>
-          <div class="menu-body"><div class="menu-header"><h3>Kulfi Falooda</h3><span class="menu-price">₹200</span></div><p>Traditional ice cream with vermicelli and rose water</p></div>
-        </div>
+
+      <div class="chip-group" style="margin-bottom:24px;">
+        <button type="button" class="chip active" data-cat="All">All Courses</button>
+        <button type="button" class="chip" data-cat="Kebabs">Awadhi Kebabs</button>
+        <button type="button" class="chip" data-cat="Biryani">Dum Biryani</button>
+        <button type="button" class="chip" data-cat="Curries">Royal Curries</button>
+        <button type="button" class="chip" data-cat="Breads">Breads</button>
+        <button type="button" class="chip" data-cat="Desserts">Shahi Desserts</button>
+        <button type="button" class="chip" data-cat="Beverages">Beverages</button>
+      </div>
+
+      <div class="menu-layout">
+        <div id="menu-items" class="menu-list" aria-live="polite"></div>
+
+        <aside class="bag-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <h2 style="font-family:var(--font-display);font-size:1.3rem;">Tasting Bill Estimator</h2>
+            <span id="bag-count" class="eyebrow-pill" style="font-size:0.72rem;font-weight:700;">0 items</span>
+          </div>
+          <div id="bag-items" class="bag-items"></div>
+          <div class="bag-totals">
+            <div class="bag-total-row"><span>Subtotal</span><span id="bag-subtotal">₹0</span></div>
+            <div class="bag-total-row"><span>GST (5%)</span><span id="bag-gst">₹0</span></div>
+            <div class="bag-total-row grand"><span>Estimated Total</span><span id="bag-grand">₹0</span></div>
+          </div>
+          <div style="display:grid;gap:10px;margin-top:18px;">
+            <a href="reservation.html" class="btn btn-primary" style="width:100%;">Reserve Table for This Meal →</a>
+            <div style="display:grid;grid-template-columns:1fr auto;gap:8px;">
+              <button type="button" id="copy-order-btn" class="btn btn-outline btn-sm">Copy List</button>
+              <button type="button" id="clear-bag-btn" class="btn btn-outline btn-sm">Clear</button>
+            </div>
+          </div>
+        </aside>
       </div>
     </div>
-  </section>
+  </main>
 
-  <footer class="footer">
-    <div class="container footer-bottom"><p>© 2024 Spice Garden. All rights reserved.</p><p>Crafted by <strong>Mohd Haziq</strong></p></div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 Spice Garden Restaurant · Interactive Concept Demo</span>
+        <a href="https://mohdhaziq-portfolio.vercel.app" target="_blank" rel="noopener" class="demo-pill">Crafted by Mohd Haziq ↗</a>
+      </div>
+    </div>
   </footer>
   <script src="../js/main.js"></script>
 </body>
