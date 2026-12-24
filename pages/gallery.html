@@ -3,116 +3,121 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Photo Gallery — Spice Garden Restaurant</title>
+  <title>Photographs | Spice Garden, Hazratganj</title>
+  <meta name="description" content="Photographs of the dining hall, courtyard, kitchen and Awadhi dishes at Spice Garden." />
   <link rel="stylesheet" href="../css/style.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-row">
-      <a href="../index.html" class="brand">
-        <span class="brand-mark">SG</span>
-        <span>
-          <span class="brand-name">Spice Garden</span>
-          <span class="brand-sub">Awadhi Kitchen · Est. 2012</span>
-        </span>
+    <div class="wrap header-bar">
+      <nav class="nav-left" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+        </ul>
+      </nav>
+      <a href="../index.html" class="wordmark">
+        Spice Garden
+        <small>Hazratganj · Est. 2012</small>
       </a>
-      <ul class="nav-links" data-nav-links>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="menu.html">Menu & Estimator</a></li>
-        <li><a href="gallery.html" class="active">Gallery</a></li>
-        <li><a href="reservation.html">Reserve a Table</a></li>
-      </ul>
-      <div class="nav-actions">
-        <a href="reservation.html" class="btn btn-primary btn-sm">Book Table</a>
-        <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-right">
+        <span class="header-hours">Daily 12:00 to 23:30</span>
+        <a href="reservation.html" class="btn btn-forest btn-sm">Reserve a table</a>
+        <button type="button" class="mobile-btn" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav">Menu</button>
       </div>
+    </div>
+    <div id="mobile-nav" class="mobile-drawer" data-mobile-drawer>
+      <a href="../index.html">Home</a>
+      <a href="menu.html">Menu and Bill Estimator</a>
+      <a href="gallery.html">Photographs</a>
+      <a href="reservation.html">Reserve a Table</a>
     </div>
   </header>
 
-  <section class="page-hero">
-    <div class="container">
-      <span class="eyebrow" style="color:#fde68a;">Visual Showcase</span>
-      <h1 class="display-title" style="margin-top:8px;">Inside Spice Garden</h1>
-      <p>Tap any photograph to inspect full-screen with keyboard navigation across our signature dishes, dining spaces, and kitchen craft.</p>
+  <section class="page-head">
+    <div class="wrap">
+      <h1 class="h-display">Photographs</h1>
+      <p>Select any photograph to inspect full size. Use Left, Right and Escape keys to move through the archive.</p>
     </div>
   </section>
 
-  <main class="section-sm">
-    <div class="container">
-      <div class="chip-group" style="margin-bottom:24px;">
-        <button type="button" class="chip active" data-gfilter="all">All 10 Photos</button>
-        <button type="button" class="chip" data-gfilter="dishes">Signature Dishes</button>
-        <button type="button" class="chip" data-gfilter="spaces">Dining Spaces</button>
-        <button type="button" class="chip" data-gfilter="kitchen">Kitchen Craft</button>
+  <main class="block">
+    <div class="wrap">
+      <div class="tab-bar" style="margin-bottom:32px;" role="group" aria-label="Photo category">
+        <button type="button" class="tab-btn active" data-gcat="all">All ten plates</button>
+        <button type="button" class="tab-btn" data-gcat="dishes">Dishes</button>
+        <button type="button" class="tab-btn" data-gcat="rooms">Dining Rooms</button>
+        <button type="button" class="tab-btn" data-gcat="kitchen">Kitchen</button>
       </div>
 
-      <div class="gallery-grid">
-        <figure class="gallery-item wide" data-gallery-item data-gcat="spaces" data-title="Royal Dining Hall — Hazratganj">
-          <img src="../images/dining-hall.jpg" alt="Royal Dining Hall" />
-          <figcaption class="gallery-cap"><strong>Royal Dining Hall</strong><div style="font-size:0.8rem;opacity:0.8;">Main Heritage Seating</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="dishes" data-title="Lucknowi Mutton Dum Biryani">
-          <img src="../images/lucknowi-biryani.jpg" alt="Lucknowi Biryani" />
-          <figcaption class="gallery-cap"><strong>Lucknowi Dum Biryani</strong><div style="font-size:0.8rem;opacity:0.8;">Copper Handi</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="dishes" data-title="Tunday Style Galouti Kebab">
-          <img src="../images/galouti-kebab.jpg" alt="Galouti Kebab" />
-          <figcaption class="gallery-cap"><strong>Galouti Kebab</strong><div style="font-size:0.8rem;opacity:0.8;">32-Spice Blend</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="spaces" data-title="Lantern-Lit Garden Patio">
-          <img src="../images/outdoor-seating.jpg" alt="Outdoor Seating" />
-          <figcaption class="gallery-cap"><strong>Garden Courtyard</strong><div style="font-size:0.8rem;opacity:0.8;">Evening Patio</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="kitchen" data-title="Master Khansama at the Flame">
-          <img src="../images/chef-cooking.jpg" alt="Chef Cooking" />
-          <figcaption class="gallery-cap"><strong>Live Tandoor & Lagan</strong><div style="font-size:0.8rem;opacity:0.8;">Behind the Kitchen</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="dishes" data-title="Awadhi Dastarkhwan Platter">
-          <img src="../images/plated-dishes.jpg" alt="Plated Dishes" />
-          <figcaption class="gallery-cap"><strong>Royal Dastarkhwan</strong><div style="font-size:0.8rem;opacity:0.8;">Curated Curries</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="spaces" data-title="Heritage Arch Interior">
-          <img src="../images/interior.jpg" alt="Restaurant Interior" />
-          <figcaption class="gallery-cap"><strong>Warm Brass Interiors</strong><div style="font-size:0.8rem;opacity:0.8;">Fine Dining</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="dishes" data-title="Royal Shahi Tukda with Rabri">
-          <img src="../images/shahi-tukda.jpg" alt="Shahi Tukda" />
-          <figcaption class="gallery-cap"><strong>Shahi Tukda</strong><div style="font-size:0.8rem;opacity:0.8;">Saffron & Pistachio</div></figcaption>
-        </figure>
-        <figure class="gallery-item" data-gallery-item data-gcat="spaces" data-title="Candlelit Evening Ambiance">
-          <img src="../images/ambiance.jpg" alt="Evening Ambiance" />
-          <figcaption class="gallery-cap"><strong>Private Majlis</strong><div style="font-size:0.8rem;opacity:0.8;">Family Celebrations</div></figcaption>
-        </figure>
-        <figure class="gallery-item wide" data-gallery-item data-gcat="kitchen" data-title="Shahi Mithai & Dessert Bar">
-          <img src="../images/dessert-bar.jpg" alt="Dessert Bar" />
-          <figcaption class="gallery-cap"><strong>Shahi Mithai & Dessert Bar</strong><div style="font-size:0.8rem;opacity:0.8;">Handcrafted Indian Sweets</div></figcaption>
-        </figure>
+      <div class="photo-grid">
+        <button type="button" class="photo-card" data-photo data-cat="rooms" data-title="Main Dining Hall">
+          <img src="../images/dining-hall.jpg" alt="Main dining hall at Spice Garden" />
+          <div class="photo-card-meta"><span class="photo-card-title">Main Dining Hall</span><span class="meta-note mono">Rooms</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="dishes" data-title="Lucknowi Mutton Dum Biryani">
+          <img src="../images/lucknowi-biryani.jpg" alt="Lucknowi Mutton Dum Biryani served in a handi" />
+          <div class="photo-card-meta"><span class="photo-card-title">Lucknowi Mutton Dum Biryani</span><span class="meta-note mono">Dishes</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="dishes" data-title="Galouti Kebab and Paratha">
+          <img src="../images/galouti-kebab.jpg" alt="Galouti kebabs plated with ulte tawe paratha" />
+          <div class="photo-card-meta"><span class="photo-card-title">Galouti Kebab and Paratha</span><span class="meta-note mono">Dishes</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="rooms" data-title="Garden Courtyard">
+          <img src="../images/outdoor-seating.jpg" alt="Outdoor garden courtyard seating in the evening" />
+          <div class="photo-card-meta"><span class="photo-card-title">Garden Courtyard</span><span class="meta-note mono">Rooms</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="kitchen" data-title="Evening Service at the Flame">
+          <img src="../images/chef-cooking.jpg" alt="Chef cooking Awadhi dishes over an open flame" />
+          <div class="photo-card-meta"><span class="photo-card-title">Evening Service at the Flame</span><span class="meta-note mono">Kitchen</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="dishes" data-title="Awadhi Curry Table">
+          <img src="../images/plated-dishes.jpg" alt="Assorted Awadhi curries and breads plated on the table" />
+          <div class="photo-card-meta"><span class="photo-card-title">Awadhi Curry Table</span><span class="meta-note mono">Dishes</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="rooms" data-title="Heritage Interior Arches">
+          <img src="../images/interior.jpg" alt="Interior arches and dining tables" />
+          <div class="photo-card-meta"><span class="photo-card-title">Heritage Interior Arches</span><span class="meta-note mono">Rooms</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="dishes" data-title="Shahi Tukda with Rabri">
+          <img src="../images/shahi-tukda.jpg" alt="Shahi Tukda topped with saffron rabri and pistachios" />
+          <div class="photo-card-meta"><span class="photo-card-title">Shahi Tukda with Rabri</span><span class="meta-note mono">Dishes</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="rooms" data-title="Private Majlis Evening Setting">
+          <img src="../images/ambiance.jpg" alt="Warm candlelit seating inside the private dining room" />
+          <div class="photo-card-meta"><span class="photo-card-title">Private Majlis</span><span class="meta-note mono">Rooms</span></div>
+        </button>
+        <button type="button" class="photo-card" data-photo data-cat="kitchen" data-title="Shahi Mithai Counter">
+          <img src="../images/dessert-bar.jpg" alt="Dessert counter displaying handcrafted Indian sweets" />
+          <div class="photo-card-meta"><span class="photo-card-title">Shahi Mithai Counter</span><span class="meta-note mono">Kitchen</span></div>
+        </button>
       </div>
     </div>
   </main>
 
-  <div id="sg-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
-    <div class="lightbox-inner">
-      <img id="lb-img" src="" alt="Gallery preview" />
-      <div class="lightbox-bar">
-        <div style="text-align:left;">
-          <strong id="lb-title" style="display:block;font-size:1rem;"></strong>
-          <span id="lb-count" style="font-size:0.82rem;opacity:0.75;"></span>
+  <div id="sg-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Full size photograph viewer">
+    <div class="lightbox-box">
+      <img id="lb-img" src="" alt="" />
+      <div class="lightbox-foot">
+        <div>
+          <strong id="lb-title" style="display:block;font-family:var(--font-serif);font-size:24px;"></strong>
+          <span id="lb-meta" class="mono" style="font-size:13px;opacity:0.75;"></span>
         </div>
         <div style="display:flex;gap:8px;">
-          <button type="button" id="lb-prev" class="lb-btn">← Prev</button>
-          <button type="button" id="lb-next" class="lb-btn">Next →</button>
-          <button type="button" id="lb-close" class="lb-btn">Close ✕</button>
+          <button type="button" id="lb-prev" class="btn btn-line-light btn-sm">Previous</button>
+          <button type="button" id="lb-next" class="btn btn-line-light btn-sm">Next</button>
+          <button type="button" id="lb-close" class="btn btn-light btn-sm">Close</button>
         </div>
       </div>
     </div>
   </div>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 Spice Garden Restaurant · Interactive Concept Demo</span>
-        <a href="https://mohdhaziq-portfolio.vercel.app" target="_blank" rel="noopener" class="demo-pill">Crafted by Mohd Haziq ↗</a>
+    <div class="wrap">
+      <div class="footer-bar" style="padding-top:0;">
+        <span>Spice Garden Restaurant (Concept Demonstration)</span>
+        <a href="https://mohdhaziq-portfolio.vercel.app" target="_blank" rel="noopener">Portfolio: Mohd Haziq</a>
       </div>
     </div>
   </footer>

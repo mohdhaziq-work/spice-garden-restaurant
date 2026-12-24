@@ -3,152 +3,153 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reserve a Table — Spice Garden Restaurant</title>
+  <title>Reservations | Spice Garden, Hazratganj</title>
+  <meta name="description" content="Reserve a table in the Main Dining Hall, Garden Courtyard or Private Majlis at Spice Garden, Lucknow." />
   <link rel="stylesheet" href="../css/style.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-row">
-      <a href="../index.html" class="brand">
-        <span class="brand-mark">SG</span>
-        <span>
-          <span class="brand-name">Spice Garden</span>
-          <span class="brand-sub">Awadhi Kitchen · Est. 2012</span>
-        </span>
+    <div class="wrap header-bar">
+      <nav class="nav-left" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+      <a href="../index.html" class="wordmark">
+        Spice Garden
+        <small>Hazratganj · Est. 2012</small>
       </a>
-      <ul class="nav-links" data-nav-links>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="menu.html">Menu & Estimator</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="reservation.html" class="active">Reserve a Table</a></li>
-      </ul>
-      <div class="nav-actions">
-        <a href="menu.html" class="btn btn-outline btn-sm">View Menu</a>
-        <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-right">
+        <span class="header-hours">Daily 12:00 to 23:30</span>
+        <a href="reservation.html" class="btn btn-forest btn-sm">Reserve a table</a>
+        <button type="button" class="mobile-btn" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav">Menu</button>
       </div>
+    </div>
+    <div id="mobile-nav" class="mobile-drawer" data-mobile-drawer>
+      <a href="../index.html">Home</a>
+      <a href="menu.html">Menu and Bill Estimator</a>
+      <a href="gallery.html">Photographs</a>
+      <a href="reservation.html">Reserve a Table</a>
     </div>
   </header>
 
-  <section class="page-hero">
-    <div class="container">
-      <span class="eyebrow" style="color:#fde68a;">Instant Online Booking</span>
-      <h1 class="display-title" style="margin-top:8px;">Reserve Your Table</h1>
-      <p>Choose your preferred seating zone and time slot to receive an instant reservation confirmation pass.</p>
+  <section class="page-head">
+    <div class="wrap">
+      <h1 class="h-display">Reserve a Table</h1>
+      <p>Tables are held for fifteen minutes past the reserved time. For groups larger than fourteen, please write to our desk directly.</p>
     </div>
   </section>
 
-  <main class="section-sm">
-    <div class="container res-grid">
-      <div class="card-panel">
-        <form id="reservation-form">
-          <div style="margin-bottom:20px;">
-            <label style="font-size:0.84rem;font-weight:700;color:var(--ink-soft);display:block;margin-bottom:10px;">1. Select Seating Zone</label>
-            <div class="zone-cards">
-              <button type="button" class="zone-btn active" data-zone="Royal Dining Hall">
-                <strong>Royal Dining Hall</strong><span>AC · Heritage Arches</span>
+  <main class="block">
+    <div class="wrap editorial-two-even">
+      <div class="form-sheet">
+        <form id="res-form" style="display:grid;gap:24px;">
+          <div>
+            <span style="display:block;font-size:13px;font-weight:600;margin-bottom:8px;">Dining Room</span>
+            <div class="choice-grid">
+              <button type="button" class="choice-btn active" data-room="Main Dining Hall">
+                <strong>Main Hall</strong>
+                <span>Indoor AC</span>
               </button>
-              <button type="button" class="zone-btn" data-zone="Garden Courtyard">
-                <strong>Garden Courtyard</strong><span>Open-Air Lantern Patio</span>
+              <button type="button" class="choice-btn" data-room="Garden Courtyard">
+                <strong>Courtyard</strong>
+                <span>Evening open air</span>
               </button>
-              <button type="button" class="zone-btn" data-zone="Private Majlis">
-                <strong>Private Majlis</strong><span>Up to 14 Guests</span>
+              <button type="button" class="choice-btn" data-room="Private Majlis">
+                <strong>Majlis</strong>
+                <span>Up to 14 guests</span>
               </button>
             </div>
           </div>
 
-          <div style="margin-bottom:20px;">
-            <label style="font-size:0.84rem;font-weight:700;color:var(--ink-soft);display:block;margin-bottom:10px;">2. Select Dining Time</label>
-            <div class="slot-grid">
-              <button type="button" class="slot-btn" data-slot="12:30 PM">12:30 PM</button>
-              <button type="button" class="slot-btn" data-slot="1:30 PM">1:30 PM</button>
-              <button type="button" class="slot-btn" data-slot="2:30 PM">2:30 PM</button>
-              <button type="button" class="slot-btn" data-slot="7:00 PM">7:00 PM</button>
-              <button type="button" class="slot-btn active" data-slot="7:30 PM">7:30 PM</button>
-              <button type="button" class="slot-btn" data-slot="8:30 PM">8:30 PM</button>
-              <button type="button" class="slot-btn" data-slot="9:30 PM">9:30 PM</button>
+          <div>
+            <span style="display:block;font-size:13px;font-weight:600;margin-bottom:8px;">Service Time</span>
+            <div class="slot-row">
+              <button type="button" class="slot-btn" data-slot="12:30">12:30</button>
+              <button type="button" class="slot-btn" data-slot="13:30">13:30</button>
+              <button type="button" class="slot-btn" data-slot="14:30">14:30</button>
+              <button type="button" class="slot-btn" data-slot="19:00">19:00</button>
+              <button type="button" class="slot-btn active" data-slot="19:30">19:30</button>
+              <button type="button" class="slot-btn" data-slot="20:30">20:30</button>
+              <button type="button" class="slot-btn" data-slot="21:30">21:30</button>
             </div>
           </div>
 
           <div class="form-grid">
             <div class="field">
-              <label for="res-name">Full Name *</label>
-              <input id="res-name" required placeholder="e.g. Aarav Sharma" />
+              <label for="res-name">Guest Name</label>
+              <input id="res-name" required placeholder="Full name" />
             </div>
             <div class="field">
-              <label for="res-email">Email for Confirmation *</label>
+              <label for="res-email">Email</label>
               <input id="res-email" type="email" required placeholder="name@example.com" />
             </div>
             <div class="field">
-              <label for="res-date">Dining Date *</label>
+              <label for="res-date">Date</label>
               <input id="res-date" type="date" required />
             </div>
             <div class="field">
               <label for="res-guests">Party Size</label>
               <select id="res-guests">
-                <option>2 Guests</option>
-                <option>3–4 Guests</option>
-                <option>5–6 Guests</option>
-                <option>7–10 Guests</option>
-                <option>10–14 Guests (Majlis)</option>
+                <option>2 guests</option>
+                <option>3 to 4 guests</option>
+                <option>5 to 6 guests</option>
+                <option>7 to 10 guests</option>
+                <option>11 to 14 guests</option>
               </select>
             </div>
             <div class="field full">
-              <label for="res-occasion">Occasion</label>
-              <select id="res-occasion">
-                <option>Casual Dining</option>
-                <option>Birthday Celebration</option>
-                <option>Anniversary Dinner</option>
-                <option>Family Get-Together</option>
-                <option>Business / Corporate Lunch</option>
-              </select>
-            </div>
-            <div class="field full">
-              <label for="res-notes">Dietary Preferences or Special Request (Optional)</label>
-              <textarea id="res-notes" rows="2" placeholder="Pure-veg table, high chair, anniversary dessert note…"></textarea>
+              <label for="res-note">Dietary Requirements or Notes (Optional)</label>
+              <textarea id="res-note" rows="2" placeholder="Vegetarian table, high chair, allergy notice"></textarea>
             </div>
           </div>
 
-          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:20px;">Confirm Table Reservation →</button>
+          <button type="submit" class="btn btn-forest">Confirm reservation</button>
         </form>
 
-        <div id="confirm-pass" class="confirm-pass" role="status">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-            <strong style="color:var(--veg);">✓ Table Reservation Confirmed</strong>
-            <span id="pass-code" class="pass-code"></span>
+        <div id="res-receipt" class="receipt-box" role="status">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:12px;">
+            <strong style="font-family:var(--font-serif);font-size:24px;">Reservation Slip</strong>
+            <span id="receipt-ref" class="mono" style="font-weight:500;"></span>
           </div>
-          <p id="pass-details" style="font-size:0.88rem;color:var(--ink);margin-top:10px;line-height:1.65;"></p>
-          <button type="button" id="copy-pass-btn" class="btn btn-dark btn-sm" style="margin-top:14px;">Copy Confirmation Pass</button>
+          <p id="receipt-body" style="margin-top:16px;font-size:14px;line-height:1.7;"></p>
+          <button type="button" id="copy-receipt" class="btn btn-line btn-sm" style="margin-top:16px;">Copy reservation slip</button>
         </div>
       </div>
 
-      <aside style="display:grid;gap:20px;">
-        <div class="card-panel" style="padding:0;overflow:hidden;">
-          <img src="../images/outdoor-seating.jpg" alt="Garden Courtyard" style="height:210px;width:100%;object-fit:cover;" />
-          <div style="padding:22px;">
-            <h3 style="font-family:var(--font-display);font-size:1.25rem;">Dining Information</h3>
-            <ul style="list-style:none;display:grid;gap:10px;margin-top:12px;font-size:0.88rem;color:var(--ink-soft);">
-              <li><strong>Address:</strong> 14 Heritage Courtyard, Hazratganj, Lucknow</li>
-              <li><strong>Lunch Hours:</strong> 12:00 PM – 3:30 PM</li>
-              <li><strong>Dinner Hours:</strong> 6:30 PM – 11:30 PM</li>
-              <li><strong>Parking:</strong> Complimentary Valet at Main Gate</li>
-              <li><strong>Grace Period:</strong> Tables held for 15 minutes past slot</li>
-            </ul>
-          </div>
-        </div>
-        <div class="card-panel" style="background:var(--surface-warm);">
-          <h3 style="font-family:var(--font-display);font-size:1.15rem;">Want to Preview Dishes First?</h3>
-          <p style="font-size:0.86rem;color:var(--ink-soft);margin-top:6px;">Use our interactive digital menu to filter Pure Veg dishes and calculate your expected bill.</p>
-          <a href="menu.html" class="btn btn-outline btn-sm" style="margin-top:14px;">Open Menu & Estimator →</a>
+      <aside style="display:grid;gap:24px;">
+        <figure class="photo-frame">
+          <img src="../images/interior.jpg" alt="Spice Garden interior tables set for evening dining" />
+          <figcaption class="photo-caption"><span>Main Dining Hall</span><span class="mono">Hazratganj</span></figcaption>
+        </figure>
+        <div style="border-top:1px solid var(--ink);padding-top:24px;">
+          <h2 class="h-sub">House Notes</h2>
+          <dl style="display:grid;gap:16px;margin-top:16px;font-size:14px;">
+            <div>
+              <dt style="font-weight:600;">Address</dt>
+              <dd style="color:var(--ink-2);">14 Heritage Courtyard, Hazratganj, Lucknow 226001</dd>
+            </div>
+            <div>
+              <dt style="font-weight:600;">Service Hours</dt>
+              <dd style="color:var(--ink-2);">Lunch 12:00 to 15:30 · Dinner 18:30 to 23:30</dd>
+            </div>
+            <div>
+              <dt style="font-weight:600;">Valet Parking</dt>
+              <dd style="color:var(--ink-2);">Complimentary valet at the south gate from 12:00 onward.</dd>
+            </div>
+          </dl>
         </div>
       </aside>
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 Spice Garden Restaurant · Interactive Concept Demo</span>
-        <a href="https://mohdhaziq-portfolio.vercel.app" target="_blank" rel="noopener" class="demo-pill">Crafted by Mohd Haziq ↗</a>
+    <div class="wrap">
+      <div class="footer-bar" style="padding-top:0;">
+        <span>Spice Garden Restaurant (Concept Demonstration)</span>
+        <a href="https://mohdhaziq-portfolio.vercel.app" target="_blank" rel="noopener">Portfolio: Mohd Haziq</a>
       </div>
     </div>
   </footer>
